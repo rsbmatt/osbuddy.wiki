@@ -1,4 +1,4 @@
-# Getting a clean 64 bit executable with updated Java
+# Getting the latest 64-bit Java and a clean executable file
 
 If you're having issues with stuttering or lower than expected framerate, you'll need to make sure that your Java installation and OSBuddy client is completely up to date.
 
