@@ -20,7 +20,7 @@ Next, open the install directory as shown in the image below and **close the OSB
 
 ![ ](https://i.imgur.com/fH4De6r.png)
 
-In the folder you just opened, select and delete the **java** and **java64** folders. 
+In the folder you just opened, select and delete the **java** and **java64** folders (if they're not there for some reason, don't worry.) 
 
 ![ ](https://i.imgur.com/W1FUsiS.png)
 
