@@ -24,5 +24,3 @@ Next, open the install directory as shown in the image below and **close the OSB
 In the folder you just opened, select and delete the **java** and **java64** folders (if they're not there for some reason, don't worry.) 
 
 ![ ](https://i.imgur.com/W1FUsiS.png)
-
-When you launch OSBuddy64.exe it will automatically download and install new versions of the Java you just deleted.
