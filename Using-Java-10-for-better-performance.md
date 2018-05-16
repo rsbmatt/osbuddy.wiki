@@ -17,7 +17,8 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.
 
 ![](https://i.imgur.com/E5BlT3w.png)
 
-* Once you've done that, save the notepad document on your desktop as OSBuddy.bat, **make sure to set the file type to all files.**![](https://i.imgur.com/Bz5W1Le.png)
+* Once you've done that, save the notepad document on your desktop as OSBuddy.bat, **make sure to set the file type to all files.**
+![](https://i.imgur.com/Bz5W1Le.png)
 
 **You can now double click your new OSBuddy.bat file to start the client.**
 
