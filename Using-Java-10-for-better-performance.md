@@ -17,3 +17,5 @@ Finally open notepad and copy the following lines. Save it on your desktop as OS
 Double click OSBuddy.bat to start the client.
 
 Confirm OSBuddy is using Java 10 using the diagnostic window found in the client links menu.
+
+![](https://i.imgur.com/DssLjeW.png)
