@@ -10,8 +10,8 @@ Next download the OSBuddy.jar and place it in the OSBuddy folder. You can find i
 
 Finally open notepad and copy the following lines. Save it on your desktop as OSBuddy.bat remembering to set the file type to all files. *.*
 
-`@echo off`
-`start javaw -Xmx512m -Xss2m -XX:+UseG1GC -XX:CompileThreshold=1500 -Dsun.java2d.noddraw=false -Dnofork=true -jar "%USERPROFILE%\OSBuddy\OSBuddy.jar"`
+`@echo off`\
+`start javaw -Xmx512m -Xss2m -XX:+UseG1GC -XX:CompileThreshold=1500 -Dsun.java2d.noddraw=false -Dnofork=true -jar "%USERPROFILE%\OSBuddy\OSBuddy.jar"`\
 `exit`
 
 Double click OSBuddy.bat to start the client.
