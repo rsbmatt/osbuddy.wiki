@@ -2,9 +2,9 @@ Java 10 was released recently.
 
 Using it instead of the much older java 8 can help with memory usage and garbage collection problems.
 
-* First, install it;
+* First, You'll have to install it;
 
-http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html
+````````http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html
 
 * Next, download the [Osbuddy.jar](http://cdn.rsbuddy.com/live/f/loader/OSBuddy.jar) and place it in your OSBuddy folder. You can find it in your windows user folder. Or enter %USERPROFILE%\OSBuddy into windows start search or the run menu.
 
