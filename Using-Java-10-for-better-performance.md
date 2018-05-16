@@ -16,8 +16,8 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.
 
 Once you've done that, save it on your desktop as OSBuddy.bat remembering to set the file type to all files. *.*
 
-Double click your new OSBuddy.bat file to start the client.
+You can now double click your new OSBuddy.bat file to start the client.
 
-You can confirm that OSBuddy is using Java 10 by using the diagnostic window found in the client links menu as shown below.
+To confirm that OSBuddy is using Java 10 by using the diagnostic window found in the client links menu as shown below.
 
 ![](https://i.imgur.com/DssLjeW.png)
