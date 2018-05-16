@@ -5,7 +5,7 @@
 
 http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html
 
-*  Next, download the [Osbuddy.jar](http://cdn.rsbuddy.com/live/f/loader/OSBuddy.jar) and place it in your OSBuddy folder. You can find it in your windows user folder. Or enter %USERPROFILE%\OSBuddy into windows start search or the run menu.
+*  Download the [Osbuddy.jar](http://cdn.rsbuddy.com/live/f/loader/OSBuddy.jar) and place it in your OSBuddy folder. You can find it in your windows user folder. Or enter %USERPROFILE%\OSBuddy into windows start search or the run menu.
 
 ![](https://i.imgur.com/g72Hjks.png)
 
