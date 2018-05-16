@@ -2,7 +2,7 @@ Java 10 was released recently.
 
 Using it instead of the much older java 8 can help with memory usage and garbage collection problems.
 
-First install it.
+First, install it;
 
 http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html
 
