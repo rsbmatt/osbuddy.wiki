@@ -3,7 +3,7 @@
 
 *  First, You'll have to download and install the correct file for your operating system;
 
-http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html
+https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot
 
 *  Download the [Osbuddy.jar](http://cdn.rsbuddy.com/live/f/loader/OSBuddy.jar) and place it in your OSBuddy folder. You can find it in your windows user folder. Or enter %USERPROFILE%\OSBuddy into windows start search or the run menu.
 
@@ -23,6 +23,6 @@ http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.
 
 **You can now double click your new OSBuddy.bat file to start the client.**
 
-* To confirm that OSBuddy is using Java 10 use the diagnostic window found in the client links menu as shown below.
+* To confirm that OSBuddy is using Java 11 use the diagnostic window found in the client links menu as shown below.
 
 ![](https://i.imgur.com/DssLjeW.png)
