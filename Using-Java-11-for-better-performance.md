@@ -1,5 +1,5 @@
 
- ### Java 10 was recently released, using it instead of the much older java 8 can help with memory usage and garbage collection problems.
+ ### Java 11 was recently released, using it instead of the much older java 8 can help with memory usage and garbage collection problems.
 
 *  First, You'll have to download and install the correct file for your operating system;
 
