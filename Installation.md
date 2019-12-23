@@ -7,7 +7,7 @@ If you're having issues with stuttering or lower than expected framerate, you'll
 
 To easily uninstall Java from your PC, you can use this tool. [Java Uninstall Tool](https://www.java.com/en/download/uninstalltool.jsp)
 
-To get the latest **64-bit** Java version, download from here. [Java 64-bit download](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=239858_230deb18db3e4014bb8e3e8324f81b43)
+To get the latest **64-bit** Java version, download from here. [Java 64-bit download](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=240728_5b13a193868b4bf28bcb45c792fce896)
 
 ---
 
